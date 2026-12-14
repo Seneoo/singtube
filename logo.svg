@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">SingTube</title>
+  <rect x="4" y="7" width="50" height="50" rx="15" fill="#211b2c" stroke="#9b82ca" stroke-width="1.5"/>
+  <path d="M24 18.5c-1.2-.8-2.7.1-2.7 1.5v24c0 1.4 1.5 2.3 2.7 1.5l18-12c1.1-.7 1.1-2.3 0-3z" fill="#cbb8f2"/>
+  <text x="68" y="44" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" letter-spacing="-1.7" fill="#8b70bd">SingTube</text>
+</svg>
