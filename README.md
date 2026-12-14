@@ -1,4 +1,4 @@
-![Banner](banner.png)
+![Banner](logo.png)
 > *Dual-screen live karaoke control room, real-time tab sync, and zero-backend YouTube search engine.*
 
 [![Status](https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge&logo=none)](https://github.com/Seneoo)
